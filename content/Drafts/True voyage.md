@@ -11,3 +11,6 @@ tags:
 > To return is to revise & this year I watched the fogbanks dissipate over the lakewater of my youth… True voyage is revision & here is mine: I unsleep on lands between. 
 
 All from “On Rain in Winter” by Tea Olive in *On The Transit of Our Ashes & Other Essay Poems*
+
+
+https://simonsarris.com/h/work-of-local-culture 
