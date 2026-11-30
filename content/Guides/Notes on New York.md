@@ -1,6 +1,6 @@
 ---
 publish: "true"
-modified: 2026-11-13
+modified: 2026-11-26
 aliases:
 ---
 ![[wsp.png]]
@@ -74,6 +74,7 @@ Some other random tips:
 
 ## Event calendars and communities
 
+- [scoutonight](https://scoutonight.com/new-york)
 - [nyc noise](https://nyc-noise.com/)
 - [cal.red](https://cal.red/)
 - [Screen Slate](https://www.screenslate.com/)

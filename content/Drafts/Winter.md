@@ -1,7 +1,23 @@
 ---
 publish: "false"
-modified: 2026-10-26
+modified: 2026-11-27
 ---
+> As the horizon bleeds into dusk,    
+> I run my hand    
+> across the nap of the land    
+> and feel frozen cornstalks    
+> bristle across my palm.    
+> 
+> Trying to piece together    
+> what is left,    
+> fingers numbed by a bitter cold    
+> and unprepared for the sting,    
+> I let the wind take my breath.    
+
+from “Early Freeze” by Gwen Nell Westerman, in *Follow the Blackbirds*
+
+~
+
 > The cold earth slept below;   
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Above the cold sky shone;   
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; And all around,   

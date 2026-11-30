@@ -1,6 +1,6 @@
 ---
 publish: "false"
-modified: 2026-11-15
+modified: 2026-11-27
 aliases:
 ---
 > Never ask Why What,  
@@ -31,3 +31,17 @@ aliases:
 > around the world in a single month, I’ll burst
 
 Chloé Allyn, from “poem for justin, late january,” in *Stone Poets* #4
+
+~
+
+> Listen here, he said,    
+> the easiest way through    
+> the woods is on a path    
+> that has already been    
+> traveled by those who    
+> went there before.     
+> Remember that.    
+> 
+> I remember.
+
+from “Henana Epe Kte” by Gwen Nell Westerman, in *Follow the Blackbirds*

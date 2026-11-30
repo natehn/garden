@@ -1,5 +1,5 @@
 ---
-publish: "true"
+publish: "false"
 modified: 2026-10-22
 ---
 - Cities: [Metropolitan Diary](https://www.nytimes.com/column/metropolitan-diary) and [Kindness of Strangers](https://www.theguardian.com/lifeandstyle/series/kindness-of-strangers)
