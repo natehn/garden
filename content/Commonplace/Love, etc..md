@@ -50,6 +50,12 @@ from “Eid Ma Clack Shaw” by Bill Callahan
 
 ~
 
+> This world—lacking tenderness or generosity, and deprived of love (we won’t pretend that seduction, the conquest and illusory possession of the Other, is “love”) suffocates in appearances and drowns in commercial exchange.
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford
+
+~
+
 > is obscene a dirty word   
 > can you take the time to show me?   
 > and if I hurry towards the end   
@@ -159,3 +165,9 @@ Chloé Allyn, from “poem for justin, late january,” in *Stone Poets* #4
 > But I've promised myself that it can
 
 from “Worried Age” by Westside Cowboy
+
+~
+
+> Sexual misery is also found within couples, families, and communities…for no other reason than mutual assurance, comfort, to create a pretense—to reconstruct the thousand-year old image of stability and security, every time referring back to the same generic, inauthentic model, eliminating all opportunities for love to blossom. The reality of love is denied (even while love is celebrated). We sustain ourselves with the illusion of unity while most of the time it is just mediocrity, failure, and bullshit.
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford

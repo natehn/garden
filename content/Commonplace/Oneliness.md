@@ -92,3 +92,9 @@ Metronomy, [“Loneliness On the Run”](https://metronomy.bandcamp.com/track/lo
 Abramović
 
 ~
+
+> *Solitude*
+>
+> The real misery is loneliness: loneliness, which isn’t even felt, except in moments of crisis. The impassable isolation of an individual cut off from others at the root in every aspect of life, and to be even more precise, in our romantic and sexual relationships, or in the absence of true relationships […]
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford

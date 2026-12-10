@@ -94,6 +94,12 @@ Pile, 2026
 
 ~
 
+> We are simple puppets. We believe that  we live, yet we merely survive on the sum of all the little renunciations, on the theft of each second, each instant. […] But all our gestures are swept off course into the whirlpool of survival, into the illusion that we are together, that we have a common fight, and in the end that fight is only a mask, a release valve for the general misery in which we struggle.
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford
+
+~
+
 > Those who can’t find anything to live for,   
 > always invent something to die for.
 > 
@@ -156,3 +162,9 @@ from the back of *Cointelshow: A Patriot Act*
 > Today is the [  ]th day of ICE’s occupation. I stay inside & count the seconds. I bring my green card from room to room. I hug the air. I float through walls. I open my mouth and say nothing to no one. I’m no longer undocumented by I am still undocumented. I tape up bed sheets to cover he curtainless windows. A little fear grows at my feet. I water it daily. I’m tired of this landscape and its light. Monochrome view America. Black branches & gray sky America. I’m tired of my body. All the birds have scattered to a different sky. I will try to whistle them home.
 
 José Felipe Ozuna, in *Stone Poets* #4 
+
+~
+
+> …there’s no way to know if calm, peaceful thoughts are actually behind those smiling eyes. Ease is in essence just a mask representing how, in a moment of non-suffering, one’s expression relaxes and one’s eye’s clear.
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford

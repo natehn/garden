@@ -24,6 +24,11 @@ comments: "false"
 - kayak along the French Broad, and stop off to sneak into the big mansion
 - didn't get a chance to visit Moog
 
+### Atlanta, GA, USA
+
+- check out [mainline](https://www.instagram.com/mainlinerecordsxx/)
+- south bend commons
+
 ### Austin, TX, USA
 - like Lexington, but if they turned everything way up to 11 and didn't make any changes to the underlying infrastructure
 - hard to visit without a car

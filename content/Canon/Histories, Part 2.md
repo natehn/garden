@@ -18,7 +18,9 @@ It was at an Ethiopian restaurant on Minneahaha that I finally had a chance to a
 
 For me, writing this piece is an effort to begin finding my way. 
 
-
+https://www.bellmuseum.umn.edu/mnisota-makhoche/
+https://en.wikipedia.org/wiki/Minnehaha
+https://en.wikipedia.org/wiki/Lake_Minnetonka
 
 
 

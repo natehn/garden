@@ -56,8 +56,8 @@ Outside of Manhattan, some other general highlights *(see further down for [[#Ri
 - The Rockaway beaches, the Coney Island Boardwalk, Brooklyn Botanical Garden + walking in Prospect Park
 - Walking around Greenwood Cemetery (parrots! look it up) then watching the sunset at Sunset Park
 - Trinidad Golden Place
-- Bed Stuy Aquarium (not a real acquarium)
-- Issue Project Room
+- Bed Stuy Aquarium (not a real aquarium)
+- Issue Project Room and Interference Archive
 - McCarren Park is a favorite, and Diamond Lil is a good spot near-ish by - Paulie Gee’s, too
 - Beacon (DIA!) and Cold Spring, if you want to get out of the city (Bull Hill, Bear Mountain, and Breakneck Ridge hikes)
 - Governor’s Island is a day trip but is fun when they have stuff going on in the summer, especially if you rent a bike or bring your own
