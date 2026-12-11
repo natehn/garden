@@ -3,6 +3,12 @@ publish: "true"
 modified: 2026-11-15
 aliases:
 ---
+> With the longest night approaching, be bewildered in the dark.
+
+Mair Allen
+
+~
+
 > Hatcher was the younger of the two, and he said to Johnson, "What do you think he was painting?" Johnson looked bemused and said, "The dark, stupid. What else could he have been painting?" Hatcher, a little hurt, said, "Frogs in the Dark, Lilypads in the Dark, Pond in the Dark. Just as many things exist in the dark as they do in the light." Johnson paused, exasperated. Then Hatcher added, "I'd like to see them. Hell, I might even buy one. Maybe there's more out there than we know.”
 
 from “The Painter of the Night,” by James Tate

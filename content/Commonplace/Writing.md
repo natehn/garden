@@ -92,6 +92,12 @@ from “To Fuzzy,” by James Tate
 
 ~
 
+> On the train ride home I had an epiphany that I had been treating my poetry like a factory, an assembly line…
+
+CA Conrad, via Mair Allen
+
+~
+
 > The poem is not the heart’s cry   
 > (Though it seems to be if you have craft enough)   
 > The poem is made to carry the heart’s cry
@@ -125,3 +131,7 @@ from “To Fuzzy,” by James Tate
 “For Joseph Kepecs” by Lew Welch, from *Ring of Bone*
 
 ~
+
+> Since early adolescence I wanted to live the life of a poet. What this meant to me was a life outside the law; it would involve disobedience and uprootedness. I would be at liberty to observe drift, read, travel, take notes, converse with friends and struggle with form
+
+Fanny Howe, via Mair Allen
