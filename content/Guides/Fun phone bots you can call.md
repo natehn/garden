@@ -17,3 +17,5 @@ For when you need the tunes without the data plan:
 - 1 (844) 387-6962 - They Might Be Giants
 - 1 (719) 266-2837 - Hall & Oates
 - 1 (424) 888-7445 - Phil Collins
+
+Jacob Ford [also maintains a list](https://docs.jacobford.com/pieces/phone-art).

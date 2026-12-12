@@ -25,3 +25,5 @@ The Soft Pink Truth, paraphrasing Romans 6
 from “THE 7 DANGER SIGNS OF SUBJECTIVITY”
 
 ~
+
+In high school, my friend used to be in a “bicycle gang” called KILL: kids into loving life.

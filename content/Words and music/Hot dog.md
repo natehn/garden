@@ -21,10 +21,11 @@ Vegan dogs don’t really do it for me. But when I was by the Mississippi, and t
 
 ~
 
-*More hot dog content.
-
+*More hot dog content.*
 
 <iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=175735138/size=small/bgcol=101112/linkcol=18621b/track=2199004761/transparent=true/" seamless><a href="https://creekbedcarter.bandcamp.com/album/peasants-revolt">Peasants Revolt by Creekbed Carter Hogan</a></iframe>
+
+~
 
 > I awake late and move like a bee    
 > through the apartment,    
@@ -43,3 +44,10 @@ Vegan dogs don’t really do it for me. But when I was by the Mississippi, and t
 > Later I will burn this bridge.
 
 *from “Pig-In-A-Blanket” by Matthew Rohrer*
+
+~
+
+![[hot dog costume.png]]
+
+Thank you Gaggleville.
+

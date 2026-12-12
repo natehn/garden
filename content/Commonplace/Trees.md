@@ -1,6 +1,6 @@
 ---
 publish: "true"
-modified: 2026-10-25
+modified: 2026-12-11
 aliases:
 tags:
 ---
@@ -171,3 +171,5 @@ from Werner Herzog’s [“Minnesota Declaration”](https://www.youtube.com/wat
 (a signal chat)
 
 ~
+
+[The great trees of New York.](https://www.nycgovparks.org/facilities/great-trees)

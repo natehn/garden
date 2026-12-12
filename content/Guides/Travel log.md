@@ -122,6 +122,7 @@ They have their own language, [Boontling](https://en.wikipedia.org/wiki/Boontlin
 
 ### Charleston, SC
 
+- Angel Oak
 - Charlestowne Tobacco & Wine
 - City Gallery
 
@@ -169,6 +170,7 @@ They have their own language, [Boontling](https://en.wikipedia.org/wiki/Boontlin
 - Heidelberg Project
 - Humboldt Forest
 - Baobob Fare
+- Trumbullplex
 
 ### Denver, CO, USA
 - Red Rocks is fun to visit, along with the nearby dinosaur footprints
@@ -186,6 +188,18 @@ They have their own language, [Boontling](https://en.wikipedia.org/wiki/Boontlin
 - find Slaughterhouse V
 - the Green Vaults
 - climb the Kreuzkirche rather than the Frauenkirche
+
+### Dublin, Ireland
+
+- [[One heart|phoenix park]]
+- the last bookstore
+- the small, free art gallery on trinity’s main campus
+- iveagh gardens
+- reading a book outside st patrick’s cathedral
+- light house cinema
+- walking the grand canal through portabello
+- chapters bookstore
+- the james joyce statue
 
 ### Faroe Islands
 - it's doable by bus, but not easy

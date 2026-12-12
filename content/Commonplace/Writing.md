@@ -1,6 +1,6 @@
 ---
 publish: "true"
-modified: 2026-10-26
+modified: 2026-12-11
 ---
 > *(to remind myself)*   
 > 
@@ -135,3 +135,23 @@ CA Conrad, via Mair Allen
 > Since early adolescence I wanted to live the life of a poet. What this meant to me was a life outside the law; it would involve disobedience and uprootedness. I would be at liberty to observe drift, read, travel, take notes, converse with friends and struggle with form
 
 Fanny Howe, via Mair Allen
+
+~
+
+> _Forget what you think you’re supposed to write_, he says—great advice then and now.
+
+in [a review of *Ink*](https://bryancurtis.substack.com/p/ink-stained-wretch-rupert-murdoch)
+
+~
+
+> When I got into the class, in the first class meeting, she told us not to read her work while we were her students.
+> 
+> I’m going to have a big enough influence on you as it is, she said. You’re going to want to please me just for being your teacher. So I don’t want you trying to imitate me. I don’t want you to write like me. And she paused here. I want you to write like _you_.
+
+Annie Dillard, via [Alexander Chee](https://themorningnews.org/annie-dillard-and-the-writing-life/)
+
+~
+
+> But in 2005 when visiting my family for a reunion I listened again to their stories about the factory, and as always these stories saddened me. On the train ride home I had an epiphany that I had been treating my poetry like a factory, an assembly line, and doing so in many different ways, from how I constructed the poems, to my tabbed and sequenced folders for submissions to magazines, etc. This was a crisis, and I stopped writing for nearly a month, needing to figure out how to climb out of these factory-like structures, or to quit writing altogether. But I wanted to thrive in the crisis rather than end the trajectory of self-discovery the poems had set me on over the years. One morning I made a list of the worst problems with the factory, and at the top of that list was "lack of being present."
+
+[CAConrad](https://www.poetryfoundation.org/poems/159376/introduction-to-somatic-poetry-rituals)

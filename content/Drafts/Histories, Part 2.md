@@ -31,7 +31,7 @@ https://en.wikipedia.org/wiki/Lake_Minnetonka
 
 
 
-
+- reflections on how I m relating today (1%, AICH drama, other stuff); I’m an explorer, exploring isn’t inherently bad
 
 
 
