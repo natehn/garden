@@ -33,6 +33,12 @@ tags:
 
 ~
 
+> Who wouldn’t give his left nut for a moment of respite? To pause, for a moment, the theft of time?
+
+from “The Dance Macabre of Sex Around the Icy Blades of Ennui,” in *Social Disease* No. 5-6, 1974, trans. Mar Stratford
+
+~
+
 ![[time-doesnt-exist-clocks-exist.png]]
 
 ~

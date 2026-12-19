@@ -1,12 +1,24 @@
 ---
 publish: "true"
-modified: 2026-11-22
+modified: 2026-12-16
 aliases:
 tags:
 ---
+> Love and sexuality: the more you talk about it, the more it loses meaning.
+
+from “The Dance Macabre of Sex Around the Icy Blades of Ennui,” in *Social Disease* No. 5-6, 1974, trans. Mar Stratford
+
+~
+
 > Love is the only thought, and pain is the only feeling.
 
 Headache, throughout *The Head Hurts but the Heart Knows the Truth*
+
+~
+
+> We must love with more consequence and poetry.
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford
 
 ~
 
@@ -25,6 +37,10 @@ Headache, throughout *The Head Hurts but the Heart Knows the Truth*
 > Perhaps I can scoot over just a bit
 
 from “i don’t care to know about love” by Sana Masud
+
+~
+
+![](https://www.youtube.com/watch?v=drRPDEuqfAE)
 
 ~
 

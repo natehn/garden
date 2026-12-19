@@ -1,6 +1,6 @@
 ---
 publish: "true"
-modified: 2026-12-11
+modified: 2026-12-15
 ---
 > *(to remind myself)*   
 > 
@@ -155,3 +155,9 @@ Annie Dillard, via [Alexander Chee](https://themorningnews.org/annie-dillard-and
 > But in 2005 when visiting my family for a reunion I listened again to their stories about the factory, and as always these stories saddened me. On the train ride home I had an epiphany that I had been treating my poetry like a factory, an assembly line, and doing so in many different ways, from how I constructed the poems, to my tabbed and sequenced folders for submissions to magazines, etc. This was a crisis, and I stopped writing for nearly a month, needing to figure out how to climb out of these factory-like structures, or to quit writing altogether. But I wanted to thrive in the crisis rather than end the trajectory of self-discovery the poems had set me on over the years. One morning I made a list of the worst problems with the factory, and at the top of that list was "lack of being present."
 
 [CAConrad](https://www.poetryfoundation.org/poems/159376/introduction-to-somatic-poetry-rituals)
+
+~
+
+> No, the *Disease* will never be a receptacle for the paltry poems people write just to make themselves feel better. There is different, radical means of self-comfort, and it’s not poems of sentimental short stories and definitely not photos of naked guys. If you want to see a naked guy, go undress your neighbor!
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford

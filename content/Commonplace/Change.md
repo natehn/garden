@@ -1,8 +1,16 @@
 ---
 publish: "true"
-modified: 2026-11-15
+modified: 2026-12-15
 ---
 *A running commentary.*
+
+~
+
+> We have to be ready—are you ready? You, are you ready to break the jaw of the old world, to tear it apart with your hands…?
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford
+
+~
 
 A few years ago, I got a tattoo on [[Left-handedness|my left wrist]] that reads *ATYT*.[^wwjd] It stands for “All that you touch,” a quotation from *The Parable of the Sower* by Octavia Butler, in full:
 
@@ -61,6 +69,12 @@ from *Horrible Creatures*, by Sever
 
 ~
 
+> We ourselves reproduce the system that oppresses us because we can’t find a way to imagine another. Don’t try to imagine, stop “thinking” and live as you can, bad at first obviously, you’re not used to living outside the rules, beyond all representation—but that’s where revolution is and nowhere else … there is no solution but breaking out—the autonegation of the self as the contents of a clearly labeled box. Let’s evade! Escape! We want everything because we are everything.
+
+from “Put An End To Sex,” in *Social Disease* No. 4, Dec. 1973, trans. Mar Stratford
+
+~
+
 > WE PUT OUR BODIES    
 > ON THE STREETS    
 > OUR BODIES IN THE TREES    
@@ -92,3 +106,6 @@ from “Chaos and My Metaschizophrenia,” by MC Chaos
 
 ~
 
+> …whoever has already felt in himself the rising force of his own destruction knows how easily he could bring himself to kill the organizers of ennui, the butchers of love, they’ll kill you if you don’t put them down first.
+
+from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford

@@ -126,6 +126,12 @@ from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans.
 
 ~
 
+> In fact, under the guise of freeing us, society will end up freeing us from freedom itself, since the freedom that they offer is not rediscovered but reconstructed—a synthetic freedom and synthetic life—we are domesticated. It’s not for nothing that we’re now in the age of plastic. Plastic is artificial yet in reality is made entirely from natural elements—plants. And thus the new man is made of plastic, and soon his nourishment will be synthetic food, too.
+
+from “The Dance Macabre of Sex Around the Icy Blades of Ennui,” in *Social Disease* No. 5-6, 1974, trans. Mar Stratford
+
+~
+
 ![[iron-post-haiku-4.png]]
 
 ~

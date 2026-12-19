@@ -51,3 +51,9 @@ Charlie shared this poem with us.
 > Walking down Kellog Street, with the full moon lighting my way, I wondered who those people really were, and why they had invited me. I had felt like a spy all evening, absorbing useless bits of information. It’s amazing what people will tell a complete [[Strangers|stranger]].
 
 from “Very Late, but Not Too Late,” by James Tate
+
+~
+
+> What you’re waiting for from others can only be in you, and what you can do best for others is what you can do best for yourself.
+
+from “The Little Penguins,” in *Social Disease* No. 3, May 1973, trans. Mar Stratford
