@@ -7,6 +7,7 @@ publish: "false"
 - `![[]]` for photos that are in the files area
 - `index` file in a folder adds text to folder page, and then you need to add a `title` attribute (make sure to set `publish` to `true` or else it messes things up)
 - Add a (case-sensitive) index for each tag desired in the `tags` folder in this vault
+- For music files, use freac to convert to mp3 before uploading
 
 ### Easter eggs and hidden pages
 

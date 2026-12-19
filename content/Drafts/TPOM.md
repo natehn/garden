@@ -14,8 +14,10 @@ Here’s my running list of bands that “fit” for me.
 - Racing Mount Pleasant
 - caroline
 - drug bug
-- 
+- English Teacher
+- mary in the junkyard
 
 Honorable mentions:
 
 - Friko
+- black midi

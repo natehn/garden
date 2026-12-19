@@ -6,6 +6,7 @@ export const specialDays: Record<string, string> = {
   "10-03": "https://www.youtube.com/watch?v=ILpCKQlDmhc",
   "10-09": "https://www.youtube.com/live/py2SYno3iCQ",
   "11-10": "/Hidden/Circulatory-System-Day",
+  "12-01": "/Hidden/Playing-chicken",
   "12-14": "https://www.youtube.com/watch?v=6pHJUUtjuCM",
 }
 
