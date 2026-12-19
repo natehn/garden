@@ -26,7 +26,7 @@ The poem reads:
 
 The author is, to this point, unknown.[^source]
 
-[^source] If you know the origin, [please email me](https://hew.tt).
+[^source]: If you know the origin, [please email me](https://hew.tt).
 
 I stayed at the treehouse for a while, soaking it in. Eventually, I moved on. The path did not emerge again, and I climbed my way up to the top. But the experience, and especially this poem, written in sharpie on a chair on a platform in a forest, has stuck with me.
 
