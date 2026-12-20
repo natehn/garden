@@ -3,6 +3,7 @@ publish: "true"
 modified: 2026-12-19
 aliases:
 tags:
+  - hidden
 ---
 ## Background
 
