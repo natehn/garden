@@ -12,9 +12,9 @@ As I made my way further and further along the path, however, it became less and
 
 The going was hard, and slow, and I worked up a sweat. I looked upward and the prospect of making my way all the way back up to the paved trail was not appetizing. I convinced myself that the trail would start up again soon. It did not. 
 
-But just as I was running out of steam, I came upon a rope, which I could use to pull myself slightly upslope, and as I made my way, and lifted my eyes, I came upon something magical: a humble treehouse. A set of platforms emerging from the slope, attached to the surrounding trees, with a swing, and a hammock, art and graffiti, more ropes, and a hammer, for iteration. 
+But just as I was running out of steam, I came upon a rope, which I could use to pull myself slightly upslope, and as I made my way, and lifted my eyes, I came upon something magical: a set of platforms emerging from the slope, attached to the surrounding trees, with a swing, and a hammock, art and graffiti, more ropes, and a hammer, for iteration. A treehouse.
 
-On one of the platforms was a chair, and on it, a short poem:
+Upon one of the platforms was a chair, and on it in sharpie, a short poem:
 
 ![[just-like-you.png]]
 
@@ -49,15 +49,15 @@ Eventually, I decided to put it to music. I have written a few different version
 ![[just like you v3.mp3]]
 *December 2026*
 
-#### Melody
+Melody
 
 ![[just like you v3 - melody.mp3]]
 
-#### Harmony
+Harmony
 
 ![[just like you v3 - harmony.mp3]]
 
-#### High part
+High part
 
 ![[just like you v3 - high part.mp3]]
 
@@ -66,14 +66,14 @@ Eventually, I decided to put it to music. I have written a few different version
 ![[just like you v4.mp3]]
 *December 2026*
 
-#### Melody
+Melody
 
 ![[just like you v4 - melody.mp3]]
 
-#### Low part
+Low part
 
 ![[just like you v4 - low part.mp3]]
 
-#### High part
+High part
 
 ![[just like you v4 - high part.mp3]]
