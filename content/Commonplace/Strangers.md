@@ -1,6 +1,6 @@
 ---
 publish: "true"
-modified: 2026-11-26
+modified: 2026-12-21
 aliases:
 tags:
 ---
@@ -54,6 +54,10 @@ I walk past the dock behind the Powderhorn Park community building. I see a kid 
 
 ~
 
+I was at my friend's party and unknowingly dapped up [the Spiderman guy](https://www.tmz.com/2026/08/24/spider-man-punches-jake-lang-at-minnesota-rally/). It was Halloween and he was wearing the Spiderman costume again. Is that allowed? Anyway, I was dressed as Alfredo Linguini from *Ratatouille*, with a plushie rat bobby-pinned to my head. I made sure to dap him up again before I left.
+
+~
+
 I am running past the sailing buildings in the Mississippi River Gorge. I usually stop in an open, gravel are there to reenergize with a nut bar before continuing my trail run. This time, I see a trio with a labrador - a middle-aged fella and two retired-looking folks who I figure are his parents. It’s Sunday morning of a long weekend, and it is hot but beautiful.
 
 I notice they are eating some gorp. I say, “A good spot for some snacks!”
@@ -81,6 +85,16 @@ As I start my trot once again, nut bar not finished but wanting to move on from 
 We walked to the bridge, and we danced. Danced, for the cars passing below. The kids were with us, and a lot of the honking and waving was for them. They had some great moves, to be sure. But there were still a few for us, when we returned. 
 
 Spreading joy cost us nothing.
+
+~
+
+I was at the doctor’s office. A fella named Ethan - I always feel kinship with Ethans - came in, he was gonna be my nurse for the day. Alongside him was a rolling blood-pressure cart with a photo of Post Malone on it. 
+
+“What’s the deal with Post Malone?” I asked.
+
+“It’s actually named *Pulse* Malone,” he responded proudly, pointing to the label. “There was a naming contest for the new machine and I won.”
+
+![[pulse malone.png]]
 
 ~
 

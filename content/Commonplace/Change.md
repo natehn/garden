@@ -1,11 +1,7 @@
 ---
 publish: "true"
-modified: 2026-12-15
+modified: 2026-12-20
 ---
-*A running commentary.*
-
-~
-
 > We have to be ready—are you ready? You, are you ready to break the jaw of the old world, to tear it apart with your hands…?
 
 from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford
@@ -109,3 +105,33 @@ from “Chaos and My Metaschizophrenia,” by MC Chaos
 > …whoever has already felt in himself the rising force of his own destruction knows how easily he could bring himself to kill the organizers of ennui, the butchers of love, they’ll kill you if you don’t put them down first.
 
 from “The Misery of Love,” in *Social Disease* No. 2, Oct.-Nov. 1972, trans. Mar Stratford
+
+~
+
+![](https://www.youtube.com/watch?v=OPm0hwBbtnI)
+
+> But don't take their prejudice to heart      
+> They hate everyone     
+> The world around them never showed     
+> How loving can be fun
+> 
+> And that's why they are how they are       
+> And that's why they don't get very far       
+> That's why they are how they are       
+> And that's why they don't get very far
+> 
+> […]
+> I've got a war of roses for a head, I am the stem  
+> And I am the thorn
+> 
+> So don't take our prejudice to heart       
+> We hate everyone       
+> The world around us never showed       
+> How loving can be fun
+> 
+> That's why we are how we are     
+> And that's why we don't get very far     
+> And that's why we are how we are     
+> And that's why we don't get very far
+
+from “Albert Road,” by English Teacher
